@@ -1,0 +1,1 @@
+// ShortlistPanel component
